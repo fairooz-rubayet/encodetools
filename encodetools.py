@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""encodetools — encode/decode text in common formats from the CLI.
+"""encodetools, encode/decode text in common formats from the CLI.
 
 Formats: base64, base32, hex, url (percent-encoding), rot13, binary.
 Text is UTF-8. Use "-" to read input from stdin.
